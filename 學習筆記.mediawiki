@@ -4,5 +4,6 @@
 ![HTML介紹與基本語法整理_page-0003](https://user-images.githubusercontent.com/84180654/174351260-21966bb6-a752-4553-acbc-26606d87f142.jpg)<br>		
 ![HTML介紹與基本語法整理_page-0004](https://user-images.githubusercontent.com/84180654/174351261-f466358a-6fcf-44d0-961f-868fe41e577a.jpg)<br>		
 ![HTML介紹與基本語法整理_page-0005](https://user-images.githubusercontent.com/84180654/174351264-d2c3c302-eaea-40f7-8451-ce10efa1aeb0.jpg)<br>		
-![HTML介紹與基本語法整理_page-0006](https://user-images.githubusercontent.com/84180654/174351265-eaaa1878-fb76-48d4-8fa3-ff093a63db3e.jpg)<br>		
+https://www.w3schools.com/html/default.asp <br>
+https://www.happycoding.today/posts/27	
 
