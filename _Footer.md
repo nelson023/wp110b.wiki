@@ -56,3 +56,4 @@ _parent -在父框架中打開文檔
 _top -在整個窗口中打開文檔
 
 from:https://www.runoob.com/
+https://www.happycoding.today/posts/27
